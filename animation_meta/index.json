@@ -1,5 +1,5 @@
 {
-  "count": 2897,
+  "count": 2916,
   "errors": [],
   "resource_root": ".",
   "schema_version": 2,
@@ -58261,6 +58261,110 @@
       "thumbnail": "u1648e-sally/u1648e-sally-thum.png",
       "unit_id": "u1648e-sally"
     },
+    "u1649e-mi": {
+      "meta": "animation_meta/u1649e-mi.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1649e-mi",
+      "resource_dir": "u1649e-mi",
+      "startup": {
+        "normal_attack": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 53,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.7667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1649e-mi/u1649e-mi-thum.png",
+      "unit_id": "u1649e-mi"
+    },
+    "u1649h-mi": {
+      "meta": "animation_meta/u1649h-mi.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1649h-mi",
+      "resource_dir": "u1649h-mi",
+      "startup": {
+        "normal_attack": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 53,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.7667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 32,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1649h-mi/u1649h-mi-thum.png",
+      "unit_id": "u1649h-mi"
+    },
+    "u1649u-mi": {
+      "meta": "animation_meta/u1649u-mi.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1649u-mi",
+      "resource_dir": "u1649u-mi",
+      "startup": {
+        "normal_attack": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 53,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.7667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 32,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1649u-mi/u1649u-mi-thum.png",
+      "unit_id": "u1649u-mi"
+    },
     "u164e-alex": {
       "meta": "animation_meta/u164e-alex.json",
       "parts": [
@@ -58295,6 +58399,552 @@
       },
       "thumbnail": "u164e-alex/u164e-alex-thum.png",
       "unit_id": "u164e-alex"
+    },
+    "u1650e-mi": {
+      "meta": "animation_meta/u1650e-mi.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1650e-mi",
+      "resource_dir": "u1650e-mi",
+      "startup": {
+        "normal_attack": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 53,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.7667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 32,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1650e-mi/u1650e-mi-thum.png",
+      "unit_id": "u1650e-mi"
+    },
+    "u1651e-al": {
+      "meta": "animation_meta/u1651e-al.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1651e-al",
+      "resource_dir": "u1651e-al",
+      "startup": {
+        "normal_attack": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 36,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1651e-al/u1651e-al-thum.png",
+      "unit_id": "u1651e-al"
+    },
+    "u1651h-al": {
+      "meta": "animation_meta/u1651h-al.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1651h-al",
+      "resource_dir": "u1651h-al",
+      "startup": {
+        "normal_attack": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 36,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 94,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 3.1333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1651h-al/u1651h-al-thum.png",
+      "unit_id": "u1651h-al"
+    },
+    "u1651u-al": {
+      "meta": "animation_meta/u1651u-al.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1651u-al",
+      "resource_dir": "u1651u-al",
+      "startup": {
+        "normal_attack": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 36,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 94,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 3.1333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1651u-al/u1651u-al-thum.png",
+      "unit_id": "u1651u-al"
+    },
+    "u1652e-al": {
+      "meta": "animation_meta/u1652e-al.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1652e-al",
+      "resource_dir": "u1652e-al",
+      "startup": {
+        "normal_attack": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 36,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 94,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 3.1333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1652e-al/u1652e-al-thum.png",
+      "unit_id": "u1652e-al"
+    },
+    "u1653e-ba": {
+      "meta": "animation_meta/u1653e-ba.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1653e-ba",
+      "resource_dir": "u1653e-ba",
+      "startup": {
+        "normal_attack": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 42,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1653e-ba/u1653e-ba-thum.png",
+      "unit_id": "u1653e-ba"
+    },
+    "u1653h-ba": {
+      "meta": "animation_meta/u1653h-ba.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1653h-ba",
+      "resource_dir": "u1653h-ba",
+      "startup": {
+        "normal_attack": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 42,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1653h-ba/u1653h-ba-thum.png",
+      "unit_id": "u1653h-ba"
+    },
+    "u1653u-ba": {
+      "meta": "animation_meta/u1653u-ba.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1653u-ba",
+      "resource_dir": "u1653u-ba",
+      "startup": {
+        "normal_attack": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 42,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1653u-ba/u1653u-ba-thum.png",
+      "unit_id": "u1653u-ba"
+    },
+    "u1654e-ba": {
+      "meta": "animation_meta/u1654e-ba.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1654e-ba",
+      "resource_dir": "u1654e-ba",
+      "startup": {
+        "normal_attack": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 42,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1654e-ba/u1654e-ba-thum.png",
+      "unit_id": "u1654e-ba"
+    },
+    "u1655e-to": {
+      "meta": "animation_meta/u1655e-to.json",
+      "parts": [
+        "body",
+        "bul",
+        "e-body",
+        "e-bul"
+      ],
+      "prefix": "u1655e-to",
+      "resource_dir": "u1655e-to",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1655e-to/u1655e-to-thum.png",
+      "unit_id": "u1655e-to"
+    },
+    "u1655h-to": {
+      "meta": "animation_meta/u1655h-to.json",
+      "parts": [
+        "body",
+        "bul",
+        "e-body",
+        "e-bul"
+      ],
+      "prefix": "u1655h-to",
+      "resource_dir": "u1655h-to",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 27,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1655h-to/u1655h-to-thum.png",
+      "unit_id": "u1655h-to"
+    },
+    "u1655u-to": {
+      "meta": "animation_meta/u1655u-to.json",
+      "parts": [
+        "body",
+        "bul",
+        "e-body",
+        "e-bul"
+      ],
+      "prefix": "u1655u-to",
+      "resource_dir": "u1655u-to",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 27,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1655u-to/u1655u-to-thum.png",
+      "unit_id": "u1655u-to"
+    },
+    "u1656e-to": {
+      "meta": "animation_meta/u1656e-to.json",
+      "parts": [
+        "body",
+        "bul",
+        "e-body",
+        "e-bul"
+      ],
+      "prefix": "u1656e-to",
+      "resource_dir": "u1656e-to",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 27,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1656e-to/u1656e-to-thum.png",
+      "unit_id": "u1656e-to"
+    },
+    "u1657e-sh": {
+      "meta": "animation_meta/u1657e-sh.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1657e-sh",
+      "resource_dir": "u1657e-sh",
+      "startup": {
+        "normal_attack": {
+          "frames": 29,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 41,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.3667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1657e-sh/u1657e-sh-thum.png",
+      "unit_id": "u1657e-sh"
+    },
+    "u1657h-sh": {
+      "meta": "animation_meta/u1657h-sh.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1657h-sh",
+      "resource_dir": "u1657h-sh",
+      "startup": {
+        "normal_attack": {
+          "frames": 29,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 41,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.3667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1657h-sh/u1657h-sh-thum.png",
+      "unit_id": "u1657h-sh"
+    },
+    "u1657u-sh": {
+      "meta": "animation_meta/u1657u-sh.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1657u-sh",
+      "resource_dir": "u1657u-sh",
+      "startup": {
+        "normal_attack": {
+          "frames": 29,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 41,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.3667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 43,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1657u-sh/u1657u-sh-thum.png",
+      "unit_id": "u1657u-sh"
     },
     "u165e-jessica": {
       "meta": "animation_meta/u165e-jessica.json",
