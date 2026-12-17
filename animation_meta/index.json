@@ -1,5 +1,5 @@
 {
-  "count": 2916,
+  "count": 2924,
   "errors": [],
   "resource_root": ".",
   "schema_version": 2,
@@ -58946,6 +58946,138 @@
       "thumbnail": "u1657u-sh/u1657u-sh-thum.png",
       "unit_id": "u1657u-sh"
     },
+    "u1658e-ur": {
+      "meta": "animation_meta/u1658e-ur.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1658e-ur",
+      "resource_dir": "u1658e-ur",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1658e-ur/u1658e-ur-thum.png",
+      "unit_id": "u1658e-ur"
+    },
+    "u1658h-ur": {
+      "meta": "animation_meta/u1658h-ur.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1658h-ur",
+      "resource_dir": "u1658h-ur",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1658h-ur/u1658h-ur-thum.png",
+      "unit_id": "u1658h-ur"
+    },
+    "u1658u-ur": {
+      "meta": "animation_meta/u1658u-ur.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1658u-ur",
+      "resource_dir": "u1658u-ur",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1658u-ur/u1658u-ur-thum.png",
+      "unit_id": "u1658u-ur"
+    },
+    "u1659e-ur": {
+      "meta": "animation_meta/u1659e-ur.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1659e-ur",
+      "resource_dir": "u1659e-ur",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1659e-ur/u1659e-ur-thum.png",
+      "unit_id": "u1659e-ur"
+    },
     "u165e-jessica": {
       "meta": "animation_meta/u165e-jessica.json",
       "parts": [
@@ -58978,6 +59110,138 @@
       },
       "thumbnail": "u165e-jessica/u165e-jessica-thum.png",
       "unit_id": "u165e-jessica"
+    },
+    "u1660e-ur2": {
+      "meta": "animation_meta/u1660e-ur2.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1660e-ur2",
+      "resource_dir": "u1660e-ur2",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1660e-ur2/u1660e-ur2-thum.png",
+      "unit_id": "u1660e-ur2"
+    },
+    "u1660h-ur2": {
+      "meta": "animation_meta/u1660h-ur2.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1660h-ur2",
+      "resource_dir": "u1660h-ur2",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1660h-ur2/u1660h-ur2-thum.png",
+      "unit_id": "u1660h-ur2"
+    },
+    "u1660u-ur2": {
+      "meta": "animation_meta/u1660u-ur2.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1660u-ur2",
+      "resource_dir": "u1660u-ur2",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1660u-ur2/u1660u-ur2-thum.png",
+      "unit_id": "u1660u-ur2"
+    },
+    "u1661e-ur2": {
+      "meta": "animation_meta/u1661e-ur2.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u1661e-ur2",
+      "resource_dir": "u1661e-ur2",
+      "startup": {
+        "normal_attack": {
+          "frames": 38,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1661e-ur2/u1661e-ur2-thum.png",
+      "unit_id": "u1661e-ur2"
     },
     "u166e-jessica": {
       "meta": "animation_meta/u166e-jessica.json",
