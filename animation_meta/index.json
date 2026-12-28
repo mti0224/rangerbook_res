@@ -1,5 +1,5 @@
 {
-  "count": 2924,
+  "count": 2963,
   "errors": [],
   "resource_root": ".",
   "schema_version": 2,
@@ -59243,6 +59243,385 @@
       "thumbnail": "u1661e-ur2/u1661e-ur2-thum.png",
       "unit_id": "u1661e-ur2"
     },
+    "u1662e-brown": {
+      "meta": "animation_meta/u1662e-brown.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1662e-brown",
+      "resource_dir": "u1662e-brown",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 16,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1662e-brown/u1662e-brown-thum.png",
+      "unit_id": "u1662e-brown"
+    },
+    "u1662h-brown": {
+      "meta": "animation_meta/u1662h-brown.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1662h-brown",
+      "resource_dir": "u1662h-brown",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 16,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1662h-brown/u1662h-brown-thum.png",
+      "unit_id": "u1662h-brown"
+    },
+    "u1662u-brown": {
+      "meta": "animation_meta/u1662u-brown.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1662u-brown",
+      "resource_dir": "u1662u-brown",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 16,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1662u-brown/u1662u-brown-thum.png",
+      "unit_id": "u1662u-brown"
+    },
+    "u1663e-brown": {
+      "meta": "animation_meta/u1663e-brown.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1663e-brown",
+      "resource_dir": "u1663e-brown",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 16,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1663e-brown/u1663e-brown-thum.png",
+      "unit_id": "u1663e-brown"
+    },
+    "u1664e-beans": {
+      "meta": "animation_meta/u1664e-beans.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1664e-beans",
+      "resource_dir": "u1664e-beans",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 49,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1664e-beans/u1664e-beans-thum.png",
+      "unit_id": "u1664e-beans"
+    },
+    "u1664h-beans": {
+      "meta": "animation_meta/u1664h-beans.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1664h-beans",
+      "resource_dir": "u1664h-beans",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 49,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 61,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.0333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1664h-beans/u1664h-beans-thum.png",
+      "unit_id": "u1664h-beans"
+    },
+    "u1664u-beans": {
+      "meta": "animation_meta/u1664u-beans.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1664u-beans",
+      "resource_dir": "u1664u-beans",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 49,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 61,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.0333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1664u-beans/u1664u-beans-thum.png",
+      "unit_id": "u1664u-beans"
+    },
+    "u1665e-beans": {
+      "meta": "animation_meta/u1665e-beans.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1665e-beans",
+      "resource_dir": "u1665e-beans",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 49,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 61,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.0333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1665e-beans/u1665e-beans-thum.png",
+      "unit_id": "u1665e-beans"
+    },
+    "u1666e-sally": {
+      "meta": "animation_meta/u1666e-sally.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u1666e-sally",
+      "resource_dir": "u1666e-sally",
+      "startup": {
+        "normal_attack": {
+          "frames": 28,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 70,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1666e-sally/u1666e-sally-thum.png",
+      "unit_id": "u1666e-sally"
+    },
+    "u1666h-sally": {
+      "meta": "animation_meta/u1666h-sally.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1666h-sally",
+      "resource_dir": "u1666h-sally",
+      "startup": {
+        "normal_attack": {
+          "frames": 28,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 70,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 55,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1666h-sally/u1666h-sally-thum.png",
+      "unit_id": "u1666h-sally"
+    },
+    "u1667e-sally": {
+      "meta": "animation_meta/u1667e-sally.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul3"
+      ],
+      "prefix": "u1667e-sally",
+      "resource_dir": "u1667e-sally",
+      "startup": {
+        "normal_attack": {
+          "frames": 28,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 70,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 55,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u1667e-sally/u1667e-sally-thum.png",
+      "unit_id": "u1667e-sally"
+    },
     "u166e-jessica": {
       "meta": "animation_meta/u166e-jessica.json",
       "parts": [
@@ -84069,6 +84448,39 @@
       "thumbnail": "u81032-kaku/u81032-kaku-thum.png",
       "unit_id": "u81032-kaku"
     },
+    "u81033-dumdum": {
+      "meta": "animation_meta/u81033-dumdum.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u81033-dumdum",
+      "resource_dir": "u81033-dumdum",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 51,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.7,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 68,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.2667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u81033-dumdum/u81033-dumdum-thum.png",
+      "unit_id": "u81033-dumdum"
+    },
     "u82-moon": {
       "meta": "animation_meta/u82-moon.json",
       "parts": [
@@ -97830,6 +98242,39 @@
       "thumbnail": "u92005-nut/u92005-nut-thum.png",
       "unit_id": "u92005-nut"
     },
+    "u92006-izac": {
+      "meta": "animation_meta/u92006-izac.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92006-izac",
+      "resource_dir": "u92006-izac",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92006-izac/u92006-izac-thum.png",
+      "unit_id": "u92006-izac"
+    },
     "u92007-abby": {
       "meta": "animation_meta/u92007-abby.json",
       "parts": [
@@ -97897,6 +98342,41 @@
       },
       "thumbnail": "u92008-colo/u92008-colo-thum.png",
       "unit_id": "u92008-colo"
+    },
+    "u92009-vincent": {
+      "meta": "animation_meta/u92009-vincent.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92009-vincent",
+      "resource_dir": "u92009-vincent",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 19,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92009-vincent/u92009-vincent-thum.png",
+      "unit_id": "u92009-vincent"
     },
     "u92010-cater": {
       "meta": "animation_meta/u92010-cater.json",
@@ -98135,6 +98615,39 @@
       "thumbnail": "u92016-obed/u92016-obed-thum.png",
       "unit_id": "u92016-obed"
     },
+    "u92017-jane": {
+      "meta": "animation_meta/u92017-jane.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92017-jane",
+      "resource_dir": "u92017-jane",
+      "startup": {
+        "normal_attack": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 17,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 37,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92017-jane/u92017-jane-thum.png",
+      "unit_id": "u92017-jane"
+    },
     "u92018-aron": {
       "meta": "animation_meta/u92018-aron.json",
       "parts": [
@@ -98169,6 +98682,39 @@
       },
       "thumbnail": "u92018-aron/u92018-aron-thum.png",
       "unit_id": "u92018-aron"
+    },
+    "u92019-dave": {
+      "meta": "animation_meta/u92019-dave.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92019-dave",
+      "resource_dir": "u92019-dave",
+      "startup": {
+        "normal_attack": {
+          "frames": 8,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92019-dave/u92019-dave-thum.png",
+      "unit_id": "u92019-dave"
     },
     "u92020-rio": {
       "meta": "animation_meta/u92020-rio.json",
@@ -98269,6 +98815,41 @@
       },
       "thumbnail": "u92022-thor/u92022-thor-thum.png",
       "unit_id": "u92022-thor"
+    },
+    "u92023-lukie": {
+      "meta": "animation_meta/u92023-lukie.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92023-lukie",
+      "resource_dir": "u92023-lukie",
+      "startup": {
+        "normal_attack": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 30,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 24,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92023-lukie/u92023-lukie-thum.png",
+      "unit_id": "u92023-lukie"
     },
     "u92024-rudy": {
       "meta": "animation_meta/u92024-rudy.json",
@@ -98404,6 +98985,41 @@
       "thumbnail": "u92027-ruru/u92027-ruru-thum.png",
       "unit_id": "u92027-ruru"
     },
+    "u92028-paul": {
+      "meta": "animation_meta/u92028-paul.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92028-paul",
+      "resource_dir": "u92028-paul",
+      "startup": {
+        "normal_attack": {
+          "frames": 20,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 29,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92028-paul/u92028-paul-thum.png",
+      "unit_id": "u92028-paul"
+    },
     "u92029-croc": {
       "meta": "animation_meta/u92029-croc.json",
       "parts": [
@@ -98471,6 +99087,713 @@
       },
       "thumbnail": "u92030-baal/u92030-baal-thum.png",
       "unit_id": "u92030-baal"
+    },
+    "u92031-gerard": {
+      "meta": "animation_meta/u92031-gerard.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92031-gerard",
+      "resource_dir": "u92031-gerard",
+      "startup": {
+        "normal_attack": {
+          "frames": 8,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.2667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 20,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92031-gerard/u92031-gerard-thum.png",
+      "unit_id": "u92031-gerard"
+    },
+    "u92032-kaldi": {
+      "meta": "animation_meta/u92032-kaldi.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92032-kaldi",
+      "resource_dir": "u92032-kaldi",
+      "startup": {
+        "normal_attack": {
+          "frames": 21,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 32,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92032-kaldi/u92032-kaldi-thum.png",
+      "unit_id": "u92032-kaldi"
+    },
+    "u92033-cenovis": {
+      "meta": "animation_meta/u92033-cenovis.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u92033-cenovis",
+      "resource_dir": "u92033-cenovis",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 20,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92033-cenovis/u92033-cenovis-thum.png",
+      "unit_id": "u92033-cenovis"
+    },
+    "u92034-yena": {
+      "meta": "animation_meta/u92034-yena.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2",
+        "bul3"
+      ],
+      "prefix": "u92034-yena",
+      "resource_dir": "u92034-yena",
+      "startup": {
+        "normal_attack": {
+          "frames": 17,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92034-yena/u92034-yena-thum.png",
+      "unit_id": "u92034-yena"
+    },
+    "u92035-kirara": {
+      "meta": "animation_meta/u92035-kirara.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u92035-kirara",
+      "resource_dir": "u92035-kirara",
+      "startup": {
+        "normal_attack": {
+          "frames": 16,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 17,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92035-kirara/u92035-kirara-thum.png",
+      "unit_id": "u92035-kirara"
+    },
+    "u92036-mumu": {
+      "meta": "animation_meta/u92036-mumu.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92036-mumu",
+      "resource_dir": "u92036-mumu",
+      "startup": {
+        "normal_attack": {
+          "frames": 50,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 50,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.6667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 29,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92036-mumu/u92036-mumu-thum.png",
+      "unit_id": "u92036-mumu"
+    },
+    "u92037-kimura": {
+      "meta": "animation_meta/u92037-kimura.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92037-kimura",
+      "resource_dir": "u92037-kimura",
+      "startup": {
+        "normal_attack": {
+          "frames": 17,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92037-kimura/u92037-kimura-thum.png",
+      "unit_id": "u92037-kimura"
+    },
+    "u92038-tevez": {
+      "meta": "animation_meta/u92038-tevez.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92038-tevez",
+      "resource_dir": "u92038-tevez",
+      "startup": {
+        "normal_attack": {
+          "frames": 13,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 30,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92038-tevez/u92038-tevez-thum.png",
+      "unit_id": "u92038-tevez"
+    },
+    "u92039-adi": {
+      "meta": "animation_meta/u92039-adi.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92039-adi",
+      "resource_dir": "u92039-adi",
+      "startup": {
+        "normal_attack": {
+          "frames": 32,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 36,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.2,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92039-adi/u92039-adi-thum.png",
+      "unit_id": "u92039-adi"
+    },
+    "u92040-pookie": {
+      "meta": "animation_meta/u92040-pookie.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92040-pookie",
+      "resource_dir": "u92040-pookie",
+      "startup": {
+        "normal_attack": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92040-pookie/u92040-pookie-thum.png",
+      "unit_id": "u92040-pookie"
+    },
+    "u92041-cheroki": {
+      "meta": "animation_meta/u92041-cheroki.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92041-cheroki",
+      "resource_dir": "u92041-cheroki",
+      "startup": {
+        "normal_attack": {
+          "frames": 7,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.2333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 18,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92041-cheroki/u92041-cheroki-thum.png",
+      "unit_id": "u92041-cheroki"
+    },
+    "u92042-poppi": {
+      "meta": "animation_meta/u92042-poppi.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92042-poppi",
+      "resource_dir": "u92042-poppi",
+      "startup": {
+        "normal_attack": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 30,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 47,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.5667,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92042-poppi/u92042-poppi-thum.png",
+      "unit_id": "u92042-poppi"
+    },
+    "u92043-ryoko": {
+      "meta": "animation_meta/u92043-ryoko.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92043-ryoko",
+      "resource_dir": "u92043-ryoko",
+      "startup": {
+        "normal_attack": {
+          "frames": 24,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 34,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.1333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 42,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.4,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92043-ryoko/u92043-ryoko-thum.png",
+      "unit_id": "u92043-ryoko"
+    },
+    "u92044-akira": {
+      "meta": "animation_meta/u92044-akira.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92044-akira",
+      "resource_dir": "u92044-akira",
+      "startup": {
+        "normal_attack": {
+          "frames": 26,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 54,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.8,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 69,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 2.3,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92044-akira/u92044-akira-thum.png",
+      "unit_id": "u92044-akira"
+    },
+    "u92052-ralph": {
+      "meta": "animation_meta/u92052-ralph.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92052-ralph",
+      "resource_dir": "u92052-ralph",
+      "startup": {
+        "normal_attack": {
+          "frames": 35,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.1667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 12,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92052-ralph/u92052-ralph-thum.png",
+      "unit_id": "u92052-ralph"
+    },
+    "u92053-guru": {
+      "meta": "animation_meta/u92053-guru.json",
+      "parts": [
+        "body",
+        "bul"
+      ],
+      "prefix": "u92053-guru",
+      "resource_dir": "u92053-guru",
+      "startup": {
+        "normal_attack": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 30,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.0,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92053-guru/u92053-guru-thum.png",
+      "unit_id": "u92053-guru"
+    },
+    "u92054-judy": {
+      "meta": "animation_meta/u92054-judy.json",
+      "parts": [
+        "body",
+        "bul",
+        "bul2"
+      ],
+      "prefix": "u92054-judy",
+      "resource_dir": "u92054-judy",
+      "startup": {
+        "normal_attack": {
+          "frames": 14,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.4667,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 28,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.9333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92054-judy/u92054-judy-thum.png",
+      "unit_id": "u92054-judy"
+    },
+    "u92055-eugene": {
+      "meta": "animation_meta/u92055-eugene.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92055-eugene",
+      "resource_dir": "u92055-eugene",
+      "startup": {
+        "normal_attack": {
+          "frames": 40,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.3333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 23,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7667,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 40,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.3333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92055-eugene/u92055-eugene-thum.png",
+      "unit_id": "u92055-eugene"
+    },
+    "u92056-tunga": {
+      "meta": "animation_meta/u92056-tunga.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92056-tunga",
+      "resource_dir": "u92056-tunga",
+      "startup": {
+        "normal_attack": {
+          "frames": 22,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.7333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 25,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.8333,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 0,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.0,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92056-tunga/u92056-tunga-thum.png",
+      "unit_id": "u92056-tunga"
+    },
+    "u92057-koichi": {
+      "meta": "animation_meta/u92057-koichi.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92057-koichi",
+      "resource_dir": "u92057-koichi",
+      "startup": {
+        "normal_attack": {
+          "frames": 9,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 33,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 1.1,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 10,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.3333,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92057-koichi/u92057-koichi-thum.png",
+      "unit_id": "u92057-koichi"
+    },
+    "u92058-hanabi": {
+      "meta": "animation_meta/u92058-hanabi.json",
+      "parts": [
+        "body"
+      ],
+      "prefix": "u92058-hanabi",
+      "resource_dir": "u92058-hanabi",
+      "startup": {
+        "normal_attack": {
+          "frames": 19,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.6333,
+          "segment": "attack_ready"
+        },
+        "skill_1": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "s_attack_ready"
+        },
+        "skill_2": {
+          "frames": 15,
+          "meaning": "segment_duration",
+          "projectile_spawn_time": false,
+          "seconds": 0.5,
+          "segment": "s2_attack_ready"
+        }
+      },
+      "thumbnail": "u92058-hanabi/u92058-hanabi-thum.png",
+      "unit_id": "u92058-hanabi"
     },
     "u93-cherina": {
       "meta": "animation_meta/u93-cherina.json",
